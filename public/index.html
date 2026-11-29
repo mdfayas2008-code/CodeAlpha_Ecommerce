@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fayas Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">FAYAS<span>STORE</span></div>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#products">Products</a>
+            <a href="#about">About</a>
+        </nav>
+
+       <button class="login-btn" id="login-btn">Login</button>
+
+<button class="cart" id="cart-btn">
+    🛒 Cart <span id="cart-count">0</span>
+</button>
+    </header>
+    
+    <div class="cart-panel" id="cart-panel" style="display:none;">
+    <h2>Your Shopping Cart</h2>
+
+    <div id="cart-items"></div>
+
+    <h3 id="cart-total">Total: ₹0</h3>
+    <button id="checkout-btn">Proceed to Checkout</button>
+
+    <button id="close-cart">Continue Shopping</button>
+</div>
+<div class="login-panel" id="login-panel" style="display:none;">
+    <h2>Login to Fayas Store</h2>
+
+    <input type="text" id="login-name" placeholder="Enter your name">
+    <input type="email" id="login-email" placeholder="Enter your email">
+
+    <button id="login-submit">Login</button>
+    <button id="login-close">Close</button>
+
+    <p id="login-message"></p>
+</div>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Discover Your<br>Next Favourite</h1>
+            <p>Style, quality and comfort — all in one place.</p>
+            <a href="#products" class="shop-btn">Shop Now</a>
+        </div>
+    </section>
+
+    <section class="products-section" id="products">
+        <h2>Our Products</h2>
+        <p class="subtitle">Explore our latest collection</p>
+
+        <div class="search-box">
+            <input type="text" id="search" placeholder="Search products...">
+        </div>
+
+        <div class="product-grid" id="product-list"></div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>About Fayas Store</h2>
+        <p>Your one-stop destination for quality products at affordable prices.</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Fayas Store | CodeAlpha Internship Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
